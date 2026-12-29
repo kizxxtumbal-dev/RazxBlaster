@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:13:40.691Z",
+  "updatedAt": "2026-12-29T02:02:27.736Z",
   "v5": [
     {
       "nombor": "601176214514",
@@ -18,6 +18,10 @@
     {
       "nombor": "601176247212",
       "panel": "Coky"
+    },
+    {
+      "nombor": "601172570558",
+      "panel": "mapis"
     }
   ],
   "blacklistNombor": [],
