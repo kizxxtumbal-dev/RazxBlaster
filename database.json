@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:49:34.608Z",
+  "updatedAt": "2026-12-29T16:56:59.417Z",
   "v5": [
     {
       "nombor": "601176214514",
@@ -30,6 +30,10 @@
     {
       "nombor": "60172895473",
       "panel": "man padu"
+    },
+    {
+      "nombor": "60129975843",
+      "panel": "firas"
     }
   ],
   "blacklistNombor": [],
