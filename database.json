@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:56:59.417Z",
+  "updatedAt": "2026-12-29T17:05:00.020Z",
   "v5": [
     {
       "nombor": "601176214514",
@@ -34,6 +34,10 @@
     {
       "nombor": "60129975843",
       "panel": "firas"
+    },
+    {
+      "nombor": "60172434342",
+      "panel": "waaiz"
     }
   ],
   "blacklistNombor": [],
