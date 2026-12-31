@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:57:50.585Z",
+  "updatedAt": "2026-12-31T13:58:42.067Z",
   "v5": [
     {
       "nombor": "601176214514",
@@ -62,6 +62,10 @@
     {
       "nombor": "60199106243",
       "panel": "Ndy store"
+    },
+    {
+      "nombor": "601123124226",
+      "panel": "nialx"
     }
   ],
   "blacklistNombor": [],
