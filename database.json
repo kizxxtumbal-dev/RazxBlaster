@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:12:10.450Z",
+  "updatedAt": "2027-01-01T00:52:04.393Z",
   "v5": [
     {
       "nombor": "601176214514",
@@ -74,6 +74,10 @@
     {
       "nombor": "601151308670",
       "panel": "Coky"
+    },
+    {
+      "nombor": "601121392899",
+      "panel": "marrstore"
     }
   ],
   "blacklistNombor": [],
